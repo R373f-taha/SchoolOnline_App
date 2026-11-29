@@ -2,6 +2,9 @@
 
 A Spring Boot backend service for an online school management system designed to teach bootcamp students.
 
+# SDLC
+it is a structured framework that defines the stages, tasks, and deliverables required to plan, build, test, deploy, and maintain high-quality software efficiently and predictably.
+
 ## Features
 
 - Student and Teacher management (both inherit from User entity)
